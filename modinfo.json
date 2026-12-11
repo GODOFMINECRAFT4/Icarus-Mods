@@ -51,13 +51,13 @@
       "name": "Floofs QOL",
       "author": "TheOrangeFloof",
       "version": "3.3",
-      "compatibility": "w260",
+      "compatibility": "w261",
       "description": "Floofs Modpack, Introduces A Bunch Of Changes And Overhauls To Items",
       "files": {
         "pak": "https://github.com/GODOFMINECRAFT4/Icarus-Mods/raw/master/TheOrangeFloof/Floofs_QOL_P.pak",
         "exmodz": "https://github.com/GODOFMINECRAFT4/Icarus-Mods/raw/master/TheOrangeFloof/Floofs_QOL.EXMODZ"
       },
-      "readmeURL": "https://github.com/GODOFMINECRAFT4/Icarus-Mods/raw/master/TheOrangeFloof/README.md"
+      "readmeURL": "https://raw.githubusercontent.com/GODOFMINECRAFT4/Icarus-Mods/master/TheOrangeFloof/README.md"
     },
     {
       "name": "Pr0fPack",
